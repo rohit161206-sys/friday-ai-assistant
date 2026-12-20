@@ -22,7 +22,7 @@ A personal Windows desktop voice assistant built with Python and the Google Gemi
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/friday-ai-assistant.git
+git clone https://github.com/<rupesh prajapati>/friday-ai-assistant.git
 cd friday-ai-assistant
 ```
 
@@ -50,5 +50,5 @@ python friday.py
 
 ## 👤 Author
 **Rupesh Prajapati**
-- LinkedIn: [Add Your LinkedIn URL]
+- LinkedIn: (https://www.linkedin.com/in/rupesh-prajapati-96463b431/)
 - GitHub: [Add Your GitHub URL]
