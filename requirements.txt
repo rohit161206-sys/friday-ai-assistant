@@ -1,0 +1,7 @@
+google-genai
+SpeechRecognition
+pyaudio
+edge-tts
+pygame
+pyautogui
+psutil
