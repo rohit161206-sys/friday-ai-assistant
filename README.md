@@ -51,4 +51,4 @@ python friday.py
 ## 👤 Author
 **Rupesh Prajapati**
 - LinkedIn: (https://www.linkedin.com/in/rupesh-prajapati-96463b431/)
-- GitHub: [Add Your GitHub URL]
+- GitHub: (https://github.com/rohit161206-sys/friday-ai-assistant)
